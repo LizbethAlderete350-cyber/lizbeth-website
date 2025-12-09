@@ -1,0 +1,37 @@
+body {
+  background-color: #000;
+  color: #f5d879;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  background-color: #111;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: #f5d879;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 50px;
+  text-align: center;
+}
+
+.placeholder {
+  width: 250px;
+  border: 3px solid #f5d879;
+  margin: 10px;
+}
+
+footer {
+  background-color: #111;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
